@@ -186,7 +186,7 @@ export const projects: Project[] = [
     slug: "team-bath-racing-electric",
     name: "Team Bath Racing Electric",
     role: "AI team · website admin",
-    year: "2021 - now",
+    year: "2021 - 2026",
     url: "https://teambathracingelectric.com",
     domain: "teambathracingelectric.com",
     logo: "/logos/team-bath-racing-electric.png",
